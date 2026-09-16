@@ -17,7 +17,7 @@
 
 			<div class="flex-grid__item flex-grid__item--cols-6">
 
-			{% render 'product-images', product , featured_image: featured_image %}
+			{% render 'product-images', featured_image: featured_image %}
 
 			</div>
 
@@ -54,4 +54,13 @@
 	</div>
 	<!-- /.section -->
 
-</div>
+</div>{%- comment -%}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'product-images', product , featured_image: featured_image %}"
+  to: "{% render 'product-images', featured_image: featured_image %}"
+  position: 628..689
+{%- endcomment -%}

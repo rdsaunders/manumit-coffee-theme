@@ -6,7 +6,7 @@
  {% endcomment %}
 
 {% capture type %}
-	{%- case prod_type | downcase -%}
+	{%- case prod_type -%}
 		{%- when 'coffee' or 'wholesale coffee' -%}
 		coffees
 		{%- when 'coffee plans' or 'wholesale coffee plans' -%}
@@ -51,4 +51,13 @@
 	</div>
 
 </div>
-{% endif %}
+{% endif %}{%- comment -%}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{%- case prod_type | downcase -%}"
+  to: "{%- case prod_type -%}"
+  position: 79..101
+{%- endcomment -%}

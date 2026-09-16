@@ -10,7 +10,16 @@
 	{% endif %}
 {% endif %}
 
-	{% render 'cart-link' | class: 'hidden--mob' %}
+	{% render 'cart-link', class: 'hidden--mob' %}
 
 </div>
-<!-- /.mobile-account-nav -->
+<!-- /.mobile-account-nav -->{%- comment -%}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{% render 'cart-link' | class: 'hidden--mob' %}"
+  to: "{% render 'cart-link', class: 'hidden--mob' %}"
+  position: 396..442
+{%- endcomment -%}
