@@ -9,8 +9,8 @@
  */
 {
   "current": {
-    "infobar_active": false,
-    "infobar_msg": "<p><strong>THE ROASTERY IS NOW CLOSED UNTIL JANUARY 5TH</strong>.</p><p><strong>WISHING YOU A VERY MERRY CHRISTMAS AND A BLESSED NEW YEAR!</strong></p>",
+    "infobar_active": true,
+    "infobar_msg": "<p><strong>CHRISTMAS BLEND & BUNDLES NOW AVAILABLE.</strong></p><p><strong>ORDER BY 17TH DECEMBER FOR GUARANTEED CHRISTMAS DELIVERY.</strong></p>",
     "max_qty": 30,
     "low_stock_threshold": 15,
     "facebook": "https://www.facebook.com/manumitcoffee/",
@@ -64,7 +64,7 @@
         "type": "home-hero",
         "settings": {
           "title": "Freedom through coffee",
-          "text": "<p><strong>The word ‘Manumit’ means ‘to set free from slavery’.</strong> <br/><br/>Manumit Coffee Roasters offers dignity and hope to survivors of modern slavery through training & employment. Our coffee is roasted by men and women who have suffered horrendous exploitation at the hands of modern slave traders but are now rebuilding their lives. </p>",
+          "text": "<p><strong>The word ‘Manumit’ means ‘to set free from slavery’.</strong>&nbsp;<br/><br/>Manumit Coffee Roasters offers dignity and hope to survivors of modern slavery through training & employment. Our coffee is roasted by men and women who have suffered horrendous exploitation at the hands of modern slave traders but are now rebuilding their lives.&nbsp;</p>",
           "img_1": "shopify://shop_images/Manumit_April_2020-1.jpg",
           "img_1_alt": "A person sorting our coffee ready for shipping",
           "img_2": "shopify://shop_images/Manumit_April_2020-82.jpg",
@@ -235,6 +235,15 @@
       "home-cta-block": {
         "type": "home-cta-block",
         "blocks": {
+          "cta_AcFJyn": {
+            "type": "cta",
+            "settings": {
+              "title": "",
+              "text": "",
+              "btn_link": "",
+              "btn_text": ""
+            }
+          },
           "1590085346239": {
             "type": "cta",
             "settings": {
@@ -273,6 +282,7 @@
           }
         },
         "block_order": [
+          "cta_AcFJyn",
           "1590085346239",
           "1590085376381",
           "1590085405597",
